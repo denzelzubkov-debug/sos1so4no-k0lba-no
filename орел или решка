@@ -1,0 +1,8 @@
+import random
+user_choice = input('Введите "орел" или "решка": ').lower()
+cast = random.randint(0,1)
+cast_word = 'орел' if cast == 1 else 'решка'
+if user_choice == cast_word:
+    print("Победа!")
+else:
+    print("Поражение")
